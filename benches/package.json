@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Benchmarks for Preact",
   "scripts": {
-    "start": "node init && node ./scripts config many_updates.html && tach --force-clean-npm-install --config dist/many_updates.config.json --manual",
+    "start": "node ./scripts config many_updates.html && tach --force-clean-npm-install --config dist/many_updates.config.json --manual",
     "analyze": "node ./scripts analyze",
     "bench": "node ./scripts bench",
     "deopts": "node ./scripts deopts",
